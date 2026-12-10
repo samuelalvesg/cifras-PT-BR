@@ -6,15 +6,15 @@ E  -> Eadd9  ,add11 %c
 [Intro]
 |F#m | E  | D  | G#7sus C# |
 |F#m | E  | D  | C#4  | C# |
- 
+
 [Verso 1]
 
 |           F#m        |E      |
-​Maria tu sabias que o teu bebê 
+​Maria tu sabias que o teu bebê
 |   Bm7           |C#4        C#        |
-andaria sobre as águas?   /  Será que tu... 
+andaria sobre as águas?   /  Será que tu...
      |F#m          |E     |
-...sabias que teu filho a 
+...sabias que teu filho a
 |       D7M       |C#4  C# |
 humanidade salvaria?
 |     D         |E       |F#m        E/G#      |F#m  E  |
@@ -28,16 +28,16 @@ humanidade salvaria?
 |           F#m       |E         |Bm7     |
 ​Maria tu sabias que o teu bebê faria
 |         C#4         C#       |
- os cegos verem?  / Será que tu... 
+ os cegos verem?  / Será que tu...
 |    F#m             |E       |
-​...sabias que o teu filho a 
+​...sabias que o teu filho a
 |     D7M      |C#4  C# |
 tempestade acalmaria?
 |     D          |E           |F#m    E/G#  |F#m  E  |
 ​Tu sabias que o teu menino viria nos redi - mir
 |       Bm7                    | % |
-​E que o filho a quem tu deste à luz 
-|C#4         |C# | 
+​E que o filho a quem tu deste à luz
+|C#4         |C# |
 iluminaria a ti?
 
 |F#m | E  | Bm7  | C#4 C# |
@@ -46,7 +46,7 @@ iluminaria a ti?
 [Verso 3]
 
 |   D              |E                 |
-​Os cegos verão, Os surdos ouvirão e 
+​Os cegos verão, Os surdos ouvirão e
 |   F#m   E/G#  |F#m  E  |
 os mortos vive-rão
 |D7M              |E    |   F#m |       %    E  |
@@ -54,7 +54,7 @@ os mortos vive-rão
 
 
 |   D             |E                 |
-​Os cegos verão, Os surdos ouvirão e 
+​Os cegos verão, Os surdos ouvirão e
 |   F#m   E/G#  |F#m  E  |
 os mortos vive-rão
 	|D7M              |E    | F#m    |C#4 C# |
@@ -68,10 +68,10 @@ os mortos vive-rão
 |   Bm7        |C#4  C# |
  Senhor da criação?
 |        F#m       |E          |
-​Maria, tu sabias que o teu bebê 
-|  D7M          |C#4/7  C#7 |   (7ª -> TENSÃO PARA D)
+​Maria, tu sabias que o teu bebê
+|  D7M          |C#4/7  C#7 |   (7ª -> tensão D  )
 governará as nações?
-|    D               |E          |F#m      E/G#  |F#m | 
+|    D               |E          |F#m      E/G#  |F#m |
 ​Tu sabias que o teu filho é o cordeiro santo de Deus?
 |      Bm7          |%    |C#4            |C# |
 ​E a criança em teus braços é o grande  eu sou?
@@ -86,10 +86,10 @@ Ele é o grande  eu sou
 |   C#4            |C# |
 Ele é o grande  eu sou
 
-|F#m | Eadd9  add11  | D7M  | C#4 C# | 2x
+|F#m | E  | D7M  | C#4 C# | 2x
 
 [Selah]
-|F#m | Eadd9  add11  | D7M  | C#4 C# | ...
+|F#m | E  | D7M  | C#4 C# | ...
 	
 Será que você sabe o que você carrega
 Será que você entente a grandeza que você leva
@@ -111,6 +111,6 @@ Valerá a Pena
 O processo valerá a pena (Vai valer a pena)
 Esta sendo gerado (Sim)
 Esta sendo gerado dentro de você (Não desista não)
-                                           F#m
+                                       ...  F#m %c
 Um grande Milagre Be-e-e-em Dentro de você 
 

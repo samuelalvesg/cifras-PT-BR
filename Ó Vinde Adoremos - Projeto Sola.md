@@ -2,79 +2,78 @@
 
 Tom: G / Tempo: 110 bpm   /  Assinatura ritmica: 4/4
 ```chords
+
 [Intro]
-|: G | % :| 2x
+|: G | % :| 2x   -> Piano
 
 [Verso 1]
 
-   |G/B   |D         |G        |D    |
+  |G/B   |Dadd9     |G        |Dadd9 |
 Ó! Vinde fiéis, triunfantes e alegres
-     |Em       |D  |
+     |Em7      |Dadd9 |
 Sim, vinde a Belém,
-      |D        | %  |
+     |Dadd9   |% |
 Já movidos de amor!
-   |D        |%        |%        |%  |
+   |Dadd9    |%       |%         |%  | -> Violão ritmado
 Nasceu vosso Rei, o Messias prometido
 
 [Refrão]
 
    |G /   / C  |G    |
 Ó! Vinde, a_do_remos!
-   |G /   / C  |D    |
-Ó! Vinde, a_do_remos!
-  |Am  G    D/F# Em |D   C  G/B   Am |G  D   |( G 1º comp. abaixo)
-Ó! Vi__in_de, a__do__re__e__mos / Ao nos_so Se_nhor!
+   |G /   / C |Dadd9  D |
+Ó! Vinde, a_do_re_____mos!
+  |Am  G      Dadd9/F# Em |Dadd9 C  G/B   Am |G   Dadd9  |( G 1º comp. abaixo)
+Ó! Vi__in_de, a________do__re____e__mos / Ao nos__so    Se_nhor!
 
 |G (4x)|
 
-
 [Verso 2]
 
-  |G       |D/F#    |G       |D/F# |  -> Violão ritmado
-Olhai, admirados, a sua humildade
-  |Em      |D         |%        |%  | 
+  |G       |Dadd9/F# |G      |Dadd9/F# | -> Violão ritmado
+Olhai, admirados,  a sua humildade
+  |Em7    |Dadd9      |%        |% | 
 Os anjos o louvam com grande fervor!
-     |D      |%       |%         |% | ->  Baixo:  |. D . D | ...
+     |Dadd9  |%       |%        |% | ->  Baixo: |. D . D | ...
 Pois veio conosco habitar, encarnado
 
 [-> Refrão]
 |G (4x) |
 
-
 [Verso 3]
 
-    |G         |D/F#   |G        |D/F# |
-Por nós, das alturas celestes baixando
-   |Em      |D        |%       |%    |  
+    |G        |Dadd9/F# |G        |Dadd9/F# |
+Por nós, das alturas   celestes baixando
+   |Em      |Dadd9    |%       |%    |  
 Em forma de servo se fez, por amor!
-      |D        |%      |%       |%  |  -> Riff 
+      |Dadd9    |%      |%       |%  |  -> Riff 
 E em glórias a vida nos dá, sempiterna
 
 [-> Refrão]
-| G (4x) | C (4x) | Em (4x) | C (4x) |
+| G (4x) | Cadd9 (4x) | Em7 (4x) | Cadd9 (4x) |
 	
-
 [Verso 4]
 
-    |G 𝄐--- |N.C.      |%        |% | ->  𝄐--- let ring
+    |G 𝄐--- |%         |%        |% | ->  𝄐--- let ring
 Nos céus adorai-o, vós anjos, em coro
    |%      |%        |%        |% |
 E todos na terra lhe rendam louvor!
-  |. D  .  D |  . D . D |
- A Deus honra e glória
-|.  D  .   D |.  D .  D | 
-Contentes ren_da_a_mos
+  |. Dadd9 . Dadd9 |. Dadd9 . Dadd9 |
+ A Deus   honra  e   glória
+|.  Dadd9 . Dadd9 |. Dadd9 . Dadd9 | 
+Contentes   renda______a__mos
 
 [-> Refrão]
 
 [Final]
-|: G (4x)  | C (4x)   | Em (4x)  | C (4x) :|  -> 2x
+
+|: G (4x)  | Cadd9 (4x)   | Em7 (4x)  | Cadd9 (4x) :| 2x
  Oh Oh Oh...Oh Oh Oh...Oh Oh Oh...Oh Oh Oh
 
 [Final Bateria/Percussão]
+
 | % (4x)   | % (4x)  |  % (4x)  | % (4x)  |
  Oh Oh Oh...Oh Oh Oh...Oh Oh Oh...Oh Oh Oh
 
 | % (4x) | % (4x) |
-
-
+```
