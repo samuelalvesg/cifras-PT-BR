@@ -74,7 +74,7 @@ Come to Bethlehem and see
 Him whose birth the angels sing
 |A/C#         |D         |   -> Piano/Orgão Crescendo
 Come adore on bended knee
-|F#m7               |E        |D    | % |-> Piano/Orgão Crescendo
+|F#m7               |E        |D    | % |-> P./O.Cresc.
 Christ the Lord the new-born   King
 
 [CHORUS 3]
