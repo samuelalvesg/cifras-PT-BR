@@ -1,9 +1,11 @@
 # Maria, Tu Sabias? - IBAB Celebração
 Tom:  F#m  /   Tempo: 104 bpm   /  Assinatura ritmica: 4/4
 ```chords
+E  -> Eadd9  ,add11 %c
+
 [Intro]
 |F#m | E  | D  | G#7sus C# |
-|F#m | E  | D  | C#4 | C# |
+|F#m | E  | D  | C#4  | C# |
  
 [Verso 1]
 
@@ -38,8 +40,8 @@ tempestade acalmaria?
 |C#4         |C# | 
 iluminaria a ti?
 
-|F#m | E  | Bm7 | C#4 C# |
-|F#m | E  | D7M | C#4 C# |
+|F#m | E  | Bm7  | C#4 C# |
+|F#m | E  | D7M  | C#4 C# |
 
 [Verso 3]
 
@@ -74,7 +76,7 @@ governará as nações?
 |      Bm7          |%    |C#4            |C# |
 ​E a criança em teus braços é o grande  eu sou?
 
-[Outro 2x]
+[Outro 3x]
 |   Dmaj9          | % |
 Ele é o grande  eu sou
 |   E6             | % |
@@ -84,22 +86,10 @@ Ele é o grande  eu sou
 |   C#4            |C# |
 Ele é o grande  eu sou
 
-[Outro v2]
-
-|   D              | % |
-Ele é o grande  eu sou
-|   E              | % |
-Ele é o grande  eu sou
-|   Bm7            | % |
-Ele é o grande  eu sou
-|   C#4            |C# |
-Ele é o grande  eu sou
-
-
-|F#m | E  | D7M | C#4 C# | 2x
+|F#m | Eadd9  add11  | D7M  | C#4 C# | 2x
 
 [Selah]
-|F#m | E  | D7M | C#4 C# | ...
+|F#m | Eadd9  add11  | D7M  | C#4 C# | ...
 	
 Será que você sabe o que você carrega
 Será que você entente a grandeza que você leva
@@ -121,6 +111,6 @@ Valerá a Pena
 O processo valerá a pena (Vai valer a pena)
 Esta sendo gerado (Sim)
 Esta sendo gerado dentro de você (Não desista não)
-                                       F#m ... %c
+                                           F#m
 Um grande Milagre Be-e-e-em Dentro de você 
 
