@@ -123,11 +123,10 @@ Respostas em você
 Por isso não desista (Não desista não) 
 |B7sus     B  |Em     |D               |C7M  | 
   Valerá a pena, o processo valerá a pena 
-              |B7sus            B  |Em   |
+              |B7sus            B  |Em  |
 (Vai valer a pena) Está sendo gerado (Sim)
 |D                   |C7M                |B7sus  B  |
   Está sendo gerado dentro de você (Não desista não)
 |Em            |D   |C7M         |B7sus     |  Em   ...  
   Um grande milagre be-e-e-em dentro de você
-
-
+```

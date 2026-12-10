@@ -54,7 +54,7 @@ E em glórias a vida nos dá, sempiterna
 	
 [Verso 4]
 
-    |G 𝄐--- |%         |%        |% | ->  𝄐--- let ring
+    |G 𝄐--- |%         |%        |% | ->  𝄐--- deixar soar
 Nos céus adorai-o, vós anjos, em coro
    |%      |%        |%        |% |
 E todos na terra lhe rendam louvor!
@@ -67,8 +67,8 @@ Contentes   renda______a__mos
 
 [Final]
 
-|: G (4x)  | Cadd9 (4x)   | Em7 (4x)  | Cadd9 (4x) :| 2x
- Oh Oh Oh...Oh Oh Oh...Oh Oh Oh...Oh Oh Oh
+|: G (4x)   | Cadd9 (4x)   | Em7 (4x)  | Cadd9 (4x) :| 2x
+ Oh Oh Oh ...  Oh Oh Oh ...  Oh Oh Oh ... Oh Oh Oh
 
 [Final Bateria/Percussão]
 
