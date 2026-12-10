@@ -1,95 +1,95 @@
 # Maria, Tu Sabias? - IBAB Celebração
 Tom:  F#m  /   Tempo: 104 bpm   /  Assinatura ritmica: 4/4
 ```chords
-E  -> Eadd9  ,add11 %c
+D  -> Dadd9  ,add11 %c
 
 [Intro]
-|F#m | E  | D  | G#7sus C# |
-|F#m | E  | D  | C#4  | C# |
+|Em  | D  | C  | F#7sus B  |
+|Em  | D  | C  | B4   | B  |
 
 [Verso 1]
 
-|           F#m        |E      |
+|           Em         |D      |
 ​Maria tu sabias que o teu bebê
-|   Bm7           |C#4        C#        |
+|   Am7           |B4         B         |
 andaria sobre as águas?   /  Será que tu...
-     |F#m          |E     |
+     |Em           |D     |
 ...sabias que teu filho a
-|       D7M       |C#4  C# |
+|       C7M       |B4   B  |
 humanidade salvaria?
-|     D         |E       |F#m        E/G#      |F#m  E  |
+|     C         |D       |Em         D/F#      |Em   D  |
 ​Tu sabias que o teu bebê era a verdadeira      luz?
-|     Bm7            |%     G#7sus    |C#4             |C# |
+|     Am7            |%     F#7sus    |B4              |B  |
 ​E que ao beijar seu bebezinho       beijavas o próprio Deus?
 
 
 [Verso 2]
 
-|           F#m       |E         |Bm7     |
+|           Em        |D         |Am7     |
 ​Maria tu sabias que o teu bebê faria
-|         C#4         C#       |
+|         B4          B        |
  os cegos verem?  / Será que tu...
-|    F#m             |E       |
+|    Em              |D       |
 ​...sabias que o teu filho a
-|     D7M      |C#4  C# |
+|     C7M      |B4   B  |
 tempestade acalmaria?
-|     D          |E           |F#m    E/G#  |F#m  E  |
+|     C          |D           |Em     D/F#  |Em   D  |
 ​Tu sabias que o teu menino viria nos redi - mir
-|       Bm7                    | % |
+|       Am7                    | % |
 ​E que o filho a quem tu deste à luz
-|C#4         |C# |
+|B4          |B  |
 iluminaria a ti?
 
-|F#m | E  | Bm7  | C#4 C# |
-|F#m | E  | D7M  | C#4 C# |
+|Em  | D  | Am7  | B4  B  |
+|Em  | D  | C7M  | B4  B  |
 
 [Verso 3]
 
-|   D              |E                 |
+|   C              |D                 |
 ​Os cegos verão, Os surdos ouvirão e
-|   F#m   E/G#  |F#m  E  |
+|   Em    D/F#  |Em   D  |
 os mortos vive-rão
-|D7M              |E    |   F#m |       %    E  |
+|C7M              |D    |   Em  |       %    D  |
 ​ E até os mudos cantarão louvores ao cordeiro
 
 
-|   D             |E                 |
+|   C             |D                 |
 ​Os cegos verão, Os surdos ouvirão e
-|   F#m   E/G#  |F#m  E  |
+|   Em    D/F#  |Em   D  |
 os mortos vive-rão
-	|D7M              |E    | F#m    |C#4 C# |
+	|C7M              |D    | Em     |B4  B  |
 ​ E até os mudos cantarão ao cordeiro
 
 
 [Verso 4]
 
-           |F#m         |E              |
+           |Em          |D              |
 ​Maria, tu sabias que o teu bebê é o
-|   Bm7        |C#4  C# |
+|   Am7        |B4   B  |
  Senhor da criação?
-|        F#m       |E          |
+|        Em        |D          |
 ​Maria, tu sabias que o teu bebê
-|  D7M          |C#4/7  C#7 |   (7ª -> tensão D  )
+|  C7M          |B4/7   B7  |   (7ª -> tensão C  )
 governará as nações?
-|    D               |E          |F#m      E/G#  |F#m |
+|    C               |D          |Em       D/F#  |Em  |
 ​Tu sabias que o teu filho é o cordeiro santo de Deus?
-|      Bm7          |%    |C#4            |C# |
+|      Am7          |%    |B4             |B  |
 ​E a criança em teus braços é o grande  eu sou?
 
 [Outro 3x]
-|   Dmaj9          | % |
+|   Cmaj(9)        | % |
 Ele é o grande  eu sou
-|   E6             | % |
+|   D6             | % |
 Ele é o grande  eu sou
-|   Bm9            | % |
+|   Am9            | % |
 Ele é o grande  eu sou
-|   C#4            |C# |
+|   B7sus          |B  |
 Ele é o grande  eu sou
 
-|F#m | E  | D7M  | C#4 C# | 2x
+|Em  | D  | C7M  | B7sus  B  | 2x
 
 [Selah]
-|F#m | E  | D7M  | C#4 C# | ...
+|Em  | D  | C7M  | B7sus  B  | ...
 	
 Será que você sabe o que você carrega
 Será que você entente a grandeza que você leva
@@ -111,6 +111,6 @@ Valerá a Pena
 O processo valerá a pena (Vai valer a pena)
 Esta sendo gerado (Sim)
 Esta sendo gerado dentro de você (Não desista não)
-                                       ...  F#m %c
+                                       ...  Em  %c
 Um grande Milagre Be-e-e-em Dentro de você 
 
