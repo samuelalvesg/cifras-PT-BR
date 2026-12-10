@@ -3,7 +3,7 @@
 Tom: G / Tempo: 110 bpm   /  Assinatura ritmica: 4/4
 ```chords
 [Intro]
-|G | % | 2x
+|: G | % :| 2x
 
 [Verso 1]
 
@@ -56,7 +56,7 @@ E em glórias a vida nos dá, sempiterna
 
 [Verso 4]
 
-    |G 𝄐--- |%         |%        |% | ->  𝄐--- let ring
+    |G 𝄐--- |N.C.      |%        |% | ->  𝄐--- let ring
 Nos céus adorai-o, vós anjos, em coro
    |%      |%        |%        |% |
 E todos na terra lhe rendam louvor!
@@ -66,11 +66,15 @@ E todos na terra lhe rendam louvor!
 Contentes ren_da_a_mos
 
 [-> Refrão]
-|: G (4x) | C (4x) | Em (4x) | C (4x) :| 2x
 
+[Final]
+|: G (4x)  | C (4x)   | Em (4x)  | C (4x) :|  -> 2x
+ Oh Oh Oh...Oh Oh Oh...Oh Oh Oh...Oh Oh Oh
 
 [Final Bateria/Percussão]
-| % (4x) | % (4x) |  % (4x) | % (4x) |
+| % (4x)   | % (4x)  |  % (4x)  | % (4x)  |
+ Oh Oh Oh...Oh Oh Oh...Oh Oh Oh...Oh Oh Oh
+
 | % (4x) | % (4x) |
 
 
