@@ -1,4 +1,4 @@
-
+	
 # Angels (Glory To God) - Phil Wickham
 
 Tom: A / Tempo: 118 bpm / Assinatura Rítmica: 4/4
@@ -7,7 +7,9 @@ Tom: A / Tempo: 118 bpm / Assinatura Rítmica: 4/4
 ```chords
 [INTRO]
 |A5 | % | % |  % |                  
-Glo - o - o - ria (in excelsis Deo)
+Glo - o - o - ria 
+
+(in excelsis Deo)
 
 |A5 | % | % |  % |                  
 Glo - o - o - ria 
@@ -66,17 +68,17 @@ For all He has done His unfailing love
 Glory to God in the highest for - ever
 
 [VERSE 3]
-|A5           |%         |
+|A5           |%         |   -> Piano/Vioão
 Come to Bethlehem and see
 |%                  |%         |  
 Him whose birth the angels sing
-|A/C#         |D         |
+|A/C#         |D         |   -> Piano/Orgão Crescendo
 Come adore on bended knee
-|F#m7               |E        |D    |  % |
+|F#m7               |E        |D    | % |-> Piano/Orgão Crescendo
 Christ the Lord the new-born   King
 
 [CHORUS 3]
-|N.C. | %  |  %  |  %  |
+|N.C. | %  |  %  |  %  |  -> Bateria/Percussão
 Glo  -  o  -  o  -   ria
 |N.C.       | %        |    
 In ex - celsis  De - o

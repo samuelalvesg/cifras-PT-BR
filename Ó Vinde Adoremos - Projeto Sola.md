@@ -66,7 +66,7 @@ E todos na terra lhe rendam louvor!
 Contentes ren_da_a_mos
 
 [-> Refrão]
-|: G (4x) | C (4x) | Em (4x) | C (4x) : | 2x
+|: G (4x) | C (4x) | Em (4x) | C (4x) :| 2x
 
 
 [Final Bateria/Percussão]

@@ -13,7 +13,7 @@ Tom:  F#m  /   Tempo: 104 bpm   /  Assinatura ritmica: 4/4
 andaria sobre as águas?   /  Será que tu... 
      |F#m          |E     |
 ...sabias que teu filho a 
-|       Bm7       |C#4  C# |
+|       D7M       |C#4  C# |
 humanidade salvaria?
 |     D         |E       |F#m        E/G#      |F#m  E  |
 ​Tu sabias que o teu bebê era a verdadeira      luz?
@@ -29,7 +29,7 @@ humanidade salvaria?
  os cegos verem?  / Será que tu... 
 |    F#m             |E       |
 ​...sabias que o teu filho a 
-|     Bm7      |C#4  C# |
+|     D7M      |C#4  C# |
 tempestade acalmaria?
 |     D          |E           |F#m    E/G#  |F#m  E  |
 ​Tu sabias que o teu menino viria nos redi - mir
@@ -39,7 +39,7 @@ tempestade acalmaria?
 iluminaria a ti?
 
 |F#m | E  | Bm7 | C#4 C# |
-|F#m | E  | D   | C#4 C# |
+|F#m | E  | D7M | C#4 C# |
 
 [Verso 3]
 
@@ -47,7 +47,7 @@ iluminaria a ti?
 ​Os cegos verão, Os surdos ouvirão e 
 |   F#m   E/G#  |F#m  E  |
 os mortos vive-rão
-|D                |E    |   F#m |       %    E  |
+|D7M              |E    |   F#m |       %    E  |
 ​ E até os mudos cantarão louvores ao cordeiro
 
 
@@ -55,7 +55,7 @@ os mortos vive-rão
 ​Os cegos verão, Os surdos ouvirão e 
 |   F#m   E/G#  |F#m  E  |
 os mortos vive-rão
-|D                |E    | F#m    |C#4 C# |
+	|D7M              |E    | F#m    |C#4 C# |
 ​ E até os mudos cantarão ao cordeiro
 
 
@@ -67,7 +67,7 @@ os mortos vive-rão
  Senhor da criação?
 |        F#m       |E          |
 ​Maria, tu sabias que o teu bebê 
-|  Bm7          |C#4/7  C#7 |   (7ª -> TENSÃO PARA D)
+|  D7M          |C#4/7  C#7 |   (7ª -> TENSÃO PARA D)
 governará as nações?
 |    D               |E          |F#m      E/G#  |F#m | 
 ​Tu sabias que o teu filho é o cordeiro santo de Deus?
@@ -96,10 +96,10 @@ Ele é o grande  eu sou
 Ele é o grande  eu sou
 
 
-|F#m | E  | D  | C#4 C# | 2x
+|F#m | E  | D7M | C#4 C# | 2x
 
 [Selah]
-|F#m | E  | D  | C#4 C# | ...
+|F#m | E  | D7M | C#4 C# | ...
 	
 Será que você sabe o que você carrega
 Será que você entente a grandeza que você leva
@@ -107,7 +107,7 @@ Há um proposito em em você
 Há um chamado em você
 Há uma luz dentro de você
 Salvação dentro de você
-Respoastas para gerações dentro de você
+Respostas para gerações dentro de você
 Por isso não desista
 Por isso não pare
 Por isso - não - não - não - não - desista
@@ -115,11 +115,12 @@ O proposito é maior
 A luz dentro de você
 Salvação dentro de você (Dentro de você)
 Beleza em você (Beleza em você)
-Respostas em você 
+Respostas em você
 Por isso não desista (Não desista não)
 Valerá a Pena
 O processo valerá a pena (Vai valer a pena)
 Esta sendo gerado (Sim)
 Esta sendo gerado dentro de você (Não desista não)
-Um grande Milagre Be-e-e-em  Dentro de você 
+                                       F#m ... %c
+Um grande Milagre Be-e-e-em Dentro de você 
 

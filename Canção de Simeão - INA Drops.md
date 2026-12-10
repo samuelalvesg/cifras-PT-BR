@@ -42,13 +42,13 @@ E eu não sou mais meu
  |Em      G6/B    |C7M  | % |
 E eu não sou mais meu
 
- |C          |%          |G6  |
+ |C          |%          |G6  | % |
 Cristo, tu és a minha porção
-   |C          |%                |G6  |
+   |C          |%                |G6  | % |
 O trigo esmagado, vinho novo e o pão
- |Em      G6/B    |C7M  |
+ |Em      G6/B    |C7M  | % |
 E eu não sou mais meu
- |Em      G6/B    |C7M  |
+ |Em      G6/B    |C7M  | % |
 E eu não sou mais meu
 
 [Pré-Refrão]
@@ -62,7 +62,9 @@ E eu não sou mais meu
 És o nome que escuto ao deitar
       |Am7         G6/B   |
 E o olhar que vejo ao 
-|1ªv: D9  || 2ªv: C7M  | % | D9  | % |
+
+|1ªv: D9  ||
+|2ªv: C7M  | % | D9  | % |
 amanhecer
 
 
@@ -70,12 +72,12 @@ amanhecer
 
    |C9  |%         |G6/B   |
 (E) Essa é minha promessa
-      |%              |C9  |%       |G6/B   | % |
+      |%              |C9  |%       |G6/B  | % |
 (E) Eu gastarei minha vida pra Te coroar
 
     |Am |%        |G6/B   |
 (E) Esse é o meu anseio
-  |%          |C9 |%            |G6/B   | % |
+  |%          |C9 |%            |G6/B  | % |
 O meu amor por Ti não será um segredo
 
 
