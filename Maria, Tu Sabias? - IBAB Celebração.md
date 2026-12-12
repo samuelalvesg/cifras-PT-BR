@@ -15,13 +15,14 @@ D  -> Dadd9  ,add11 %c
 andaria sobre as águas?   /  Será que tu...
      |Em           |D     |
 ...sabias que teu filho a
-|       C7M       |B4   B  |
+|       C7M       |B7sus  B  |
 humanidade salvaria?
-|     C         |D       |Em         D/F#      |Em   D  |
-​Tu sabias que o teu bebê era a verdadeira      luz?
-|     Am7            |%     F#7sus    |B4              |B  |
-​E que ao beijar seu bebezinho       beijavas o próprio Deus?
-
+|     C         |D       |Em         D/F#  |Em   D  |
+​Tu sabias que o teu bebê era a verdadeira  luz?
+|     Am7            |%     F#7sus |
+​E que ao beijar seu bebezinho       
+  |B4              |B  |
+beijavas o próprio Deus?
 
 [Verso 2]
 
@@ -31,21 +32,21 @@ humanidade salvaria?
  os cegos verem?  / Será que tu...
 |    Em              |D       |
 ​...sabias que o teu filho a
-|     C7M      |B4   B  |
+|     C7M      |B7sus  B  |
 tempestade acalmaria?
 |     C          |D           |Em     D/F#  |Em   D  |
-​Tu sabias que o teu menino viria nos redi - mir
+​Tu sabias que o teu menino viria nos redi____mir
 |       Am7                    | % |
 ​E que o filho a quem tu deste à luz
-|B4          |B  |
+|B7sus       |B  |
 iluminaria a ti?
 
-|Em  | D  | Am7  | B4  B  |
-|Em  | D  | C7M  | B4  B  |
+|Em  | D  | Am7  | B7sus  B  |
+|Em  | D  | C7M  | B4     B  |
 
 [Verso 3]
 
-|   C              |D                 |
+|   C              |D              |
 ​Os cegos verão, Os surdos ouvirão e
 |   Em    D/F#  |Em   D  |
 os mortos vive-rão
@@ -53,7 +54,7 @@ os mortos vive-rão
  E os mudos cantarão louvores ao cordeiro
 
 
-|   C              |D                 |
+|   C              |D              |
 ​Os cegos verão, Os surdos ouvirão e
 |   Em    D/F#  |Em   D  |
 os mortos vive-rão
@@ -63,11 +64,11 @@ E os mudos cantarão ao cordeiro
 
 [Verso 4]
 
-           |Em          |D              |
+           |Em          |D         |
 ​Maria, tu sabias que o teu bebê é o
-|   Am7        |B4   B  |
+|   Am7        |B7sus  B  |
  Senhor da criação?
-|           Em        |D          |
+|           Em        |D       |
 ​Maria, tu sabias que o teu bebê
 |  C7M          |B7sus  B  |
 governará as nações?
@@ -77,6 +78,7 @@ governará as nações?
 ​E a criança em teus braços é o grande  eu sou?
 
 [Outro 3x]
+
 |   Cmaj(9)        | % |
 Ele é o grande  eu sou
 |   D6             | % |
@@ -86,7 +88,8 @@ Ele é o grande  eu sou
 |   B7sus          |B  |
 Ele é o grande  eu sou
 
-|Em  | D  | C7M  | B7sus  B  | 2x
+|Em  | D  | C7M  | B7sus  B  |
+|Em  | D  | C7M  | B4     B  |
 
 [Interlúdio]
 
@@ -127,6 +130,6 @@ Por isso não desista (Não desista não)
 (Vai valer a pena) Está sendo gerado (Sim)
 |D                   |C7M                |B7sus  B  |
   Está sendo gerado dentro de você (Não desista não)
-|Em            |D   |C7M         |B7sus     |  Em   ...  
-  Um grande milagre be-e-e-em dentro de você
+|Em            |D   |C7M         |B7sus   B     | Em   ...  
+  Um grande milagre be-e-e-em dentro      de você
 ```

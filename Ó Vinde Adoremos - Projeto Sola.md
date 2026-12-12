@@ -23,8 +23,8 @@ Nasceu vosso Rei, o Messias prometido
 Ó! Vinde, a_do_remos!
    |G /   / C |Dadd9  D |
 Ó! Vinde, a_do_re_____mos!
-  |Am  G      Dadd9/F# Em |Dadd9 C  G/B   Am |G   Dadd9  |( G 1º comp. abaixo)
-Ó! Vi__in_de, a________do__re____e__mos / Ao nos__so    Se_nhor!
+  |Am  G      Dadd9/F#  Em |Dadd9  C  G/B   Am |G   Dadd9/F# |( G 1º comp. abaixo)
+Ó! Vi__in_de, a_________do__re_____e__mos / Ao nos__so       Se_nhor!
 
 |G (4x)|
 
@@ -54,20 +54,21 @@ E em glórias a vida nos dá, sempiterna
 	
 [Verso 4]
 
-    |G 𝄐--- |%         |%        |% | ->  𝄐--- deixar soar
+    |G 𝄐--- |%         |%        |% | -> 𝄐--- =deixar soar
 Nos céus adorai-o, vós anjos, em coro
    |%      |%        |%        |% |
 E todos na terra lhe rendam louvor!
-  |. Dadd9 . Dadd9 |. Dadd9 . Dadd9 |
+  |. Dadd9 . Dadd9 |. Dadd9 . Dadd9 | 𝄐---
  A Deus   honra  e   glória
-|.  Dadd9 . Dadd9 |. Dadd9 . Dadd9 | 
+|.  Dadd9 . Dadd9 |. Dadd9 . Dadd9 | 𝄐---
 Contentes   renda______a__mos
 
 [-> Refrão]
 
 [Final]
 
-|: G (4x)   | Cadd9 (4x)   | Em7 (4x)  | Cadd9 (4x) :| 2x
+| G (4x)   | Cadd9 (4x)   | Em7 (4x)  | Cadd9 (4x) |
+| G (4x)   | Cadd9 (4x)   | Em7 (4x)  | Cadd9 (4x) |
  Oh Oh Oh ...  Oh Oh Oh ...  Oh Oh Oh ... Oh Oh Oh
 
 [Final Bateria/Percussão]

@@ -29,77 +29,86 @@ Capotraste: 2ª casa (forma de G)
 
 ```chords
 [Intro]
-|: C | % | G6  | % :| 2x 
+|: D | % | A6  | % :| 2x 
 
 [Verso 1]
 
-  |C               |%      |G6  | % |
+  |D               |%      |A6  | % |
 Os meus olhos viram a salvação
-  |C               |%            |G6  | % |
+  |D               |%            |A6  | % |
 A luz para o mundo, esperança da terra
- |Em      G6/B    |C7M  |
+ |F#m      A6/C#    |D7M  |
 E eu não sou mais meu 
- |Em      G6/B    |C7M  | % |
+ |F#m      A6/C#    |D7M  | % |
 E eu não sou mais meu
 
- |C          |%          |G6  | % |
+ |D          |%          |A6  | % |
 Cristo, tu és a minha porção
-   |C          |%                |G6  | % |
+   |D          |%                |A6  | % |
 O trigo esmagado, vinho novo e o pão
- |Em      G6/B    |C7M  | % |
+ |F#m      A6/C#    |D7M  | % |
 E eu não sou mais meu
- |Em      G6/B    |C7M  | % |
+ |F#m      A6/C#    |D7M  | % |
 E eu não sou mais meu
 
 [Pré-Refrão]
 
-     |Am7      G6/B     |C7M  |
+     |Bm7      A6/C#     |D7M  |
 És a fome que me faz cantar
-     |Am7      G6/B    |C7M  |
+     |Bm7      A6/C#    |D7M  |
 És a sede que me faz beber
 
-     |Am7        G6/B      |C7M  |
+     |Bm7        A6/C#      |D7M  |
 És o nome que escuto ao deitar
-      |Am7         G6/B   |
+      |Bm7         A6/C# |
 E o olhar que vejo ao 
-
-|1ªv: D9  ||
-|2ªv: C7M  | % | D9  | % |
+     |Dadd9  |
 amanhecer
-
 
 [Refrão 2x]
 
-   |C9  |%         |G6/B   |
-(E) Essa é minha promessa
-      |%              |C9  |%       |G6/B  | % |
-(E) Eu gastarei minha vida pra Te coroar
+   |Dadd9  |%         |A/C# |
+(E) Essa   é minha promessa
+      |%              |Dadd9  |%       |A/C# | % |
+(E) Eu gastarei minha vida   pra Te coroar
 
-    |Am |%        |G6/B   |
-(E) Esse é o meu anseio
-  |%          |C9 |%            |G6/B  | % |
-O meu amor por Ti não será um segredo
+    |Bm7  |%        |A6/C#  |
+(E) Esse  é o meu anseio
+  |%          |Dadd9  |%            |A/C# | % |
+O meu amor por Ti    não será um segredo
 
 
-[-> Pré-Refrão]
+[Pré-Refrão]
+
+     |Bm7      A6/C#     |D7M  |
+És a fome que me faz cantar
+     |Bm7      A6/C#    |D7M  |
+És a sede que me faz beber
+
+     |Bm7        A6/C#      |D7M  |
+És o nome que escuto ao deitar
+      |Bm7         A6/C# |
+E o olhar que vejo ao 
+     |D7M   | % | E9  | % |
+amanhecer
+
 [-> Refrão]
 
 
 [Refrão Final]
- |C9  |%          |Dadd9  |
-E essa é minha promessa
-     |%            |Em  |%       |Bm(add11)  | % |
+ |Dadd9  |%          |Eadd9  |
+E essa   é minha promessa
+     |%            |F#m7 |%       |A7M/C# | % |
 E Eu gastarei minha vida pra Te coroar
 
-|Am  |%       |G6/B   |
+|Bm7 |%       |A/C# |
 Esse é o meu anseio
-  |%          |C9 |%            |G6/B   |
-O meu amor por Ti não será um segredo
+  |%          |Dadd9  |%            |A/C# |
+O meu amor por Ti    não será um segredo
 
-| C9  | % | G6/B  | % | C9  | % | G6/B | %  |
-| Am  | % | G6/B  | % | C9  | % | D4    | D  |
+| Dadd9  | % | A/C# | % | Dadd9  | % | A/C#  | % |
+| Bm7   | % | A/C#  | % | Dadd9  | % | E4   | E  |
 
 [-> Refrão - lento]
 [-> Refrão - só voz]
-
 ```
